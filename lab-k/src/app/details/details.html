@@ -1,0 +1,18 @@
+@if (person; as currentPerson) {
+  <article class="person-card">
+    <h2>{{ currentPerson.firstName }} {{ currentPerson.lastName }}</h2>
+
+    <dl>
+      <dt>Wiek</dt>
+      <dd>{{ currentPerson.age }} lat</dd>
+
+      <dt>Adres</dt>
+      <dd>
+        {{ currentPerson.address.street }}<br>
+        {{ currentPerson.address.postCode }} {{ currentPerson.address.city }}
+      </dd>
+    </dl>
+  </article>
+} @else {
+  <p>Nie znaleziono osoby.</p>
+}
