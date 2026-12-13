@@ -1,0 +1,50 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  background-color: #263b55;
+  color: white;
+  padding: 25px 20px;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.router-outlet {
+  padding: 25px;    
+}
+
+footer {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background-color: #263b55;
+    text-align: center;
+    color: white;
+    padding: 18px;
+    font-size: 14px;
+    margin-top: 30px;
+    box-sizing: border-box;
+}
+
+a:visited {
+  color: white;
+}
+
+nav a{
+  margin: 0 10px;
+}

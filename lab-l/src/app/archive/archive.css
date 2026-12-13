@@ -1,0 +1,45 @@
+.container {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+h2 {
+  margin: 0 0 16px;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px auto;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.deadline {
+  color: #555;
+  font-size: 14px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #b91c1c;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #991b1b;
+}

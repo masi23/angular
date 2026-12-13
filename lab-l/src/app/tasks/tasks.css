@@ -1,0 +1,96 @@
+.container {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: 1fr 140px auto;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.deadline {
+  color: #555;
+  font-size: 14px;
+}
+
+.actions input {
+  cursor: pointer;
+}
+
+.new-task {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.new-task .form-group + .form-group {
+  margin-top: 12px;
+}
+
+.new-task label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.new-task .form-control {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.new-task .btn-primary {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.new-task .btn-primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.new-task .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.task.completed {
+  background: #f0fdf4;
+}
+
+.task.completed .title {
+  color: #555;
+  text-decoration: line-through;
+}
+
+.archive-button {
+  margin-bottom: 12px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
